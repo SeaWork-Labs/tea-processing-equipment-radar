@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "茶叶加工设备招投标商机雷达"
+display_name_en: "Tea Processing Equipment Radar"
+short_description: "查杀青揉捻烘干色选包装与成套制茶线设备采购商机"
+description: "面向茶叶加工设备制造与集成企业发现设备采购线索；覆盖杀青、揉捻、发酵、烘干、炒制、理条、筛分色选、包装及成套初制精制线的采购安装与改造升级；默认查全国近30个自然日第1页，排除茶叶种植与茶园建设、茶叶实物采购、加工车间土建、通用食品生产线与检测仪器单采，分析默认近6个月有限样本。"
+default_prompt: "使用 $tea-processing-equipment-radar 查询茶叶加工设备商机，并保留设备类型与工序、产能与台套数、业务形态、金额口径、资质业绩要求及交货安装要求的核验状态。"
+examples_zh:
+  - "查全国近30天茶叶杀青机、揉捻机、烘干设备和成套初制生产线采购项目，先看第1页。"
+  - "查福建、浙江、云南茶叶加工设备、色选机和茶叶包装机采购线索。"
+  - "分析近6个月茶叶加工设备采购与初制精制线改造项目，说明设备类型、处理能力和预算口径。"
+examples_en:
+  - "Find nationwide tea fixation machines, rolling machines, dryers and complete primary processing line projects from the past 30 days, starting with page one."
+  - "Find tea processing equipment, color sorters and tea packaging machine purchases in Fujian, Zhejiang and Yunnan."
+  - "Analyze six months of tea processing equipment purchases and primary/refining line upgrades, stating equipment types, capacity and budget bases."
+interface:
+  display_name: "茶叶加工设备招投标商机雷达"
+  short_description: "查杀青揉捻烘干色选包装与成套制茶线设备采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $tea-processing-equipment-radar 查询茶叶加工设备商机。"
